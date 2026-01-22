@@ -11,9 +11,9 @@ const ContactSection = ({ t, lang }) => {
           </h2>
           <div className="space-y-5">
             {[
-              { icon: Phone, title: t.feedback.phone, value: '+996 706‒51‒65‒06', color: 'from-purple-500 to-pink-500' },
-              { icon: Instagram, title: 'Instagram', value: '@82_school_official', color: 'from-pink-500 to-rose-500' },
-              { icon: Music, title: 'TikTok', value: '@82schoolbish', color: 'from-gray-700 to-gray-900' }
+//               { icon: Phone, title: t.feedback.phone, value: '+996 706‒51‒65‒06', color: 'from-purple-500 to-pink-500' },
+//               { icon: Instagram, title: 'Instagram', value: '@82_school_official', color: 'from-pink-500 to-rose-500' },
+              { icon: Music, title: 'TikTok', value: '@jaryk_koom?_r=1', color: 'from-gray-700 to-gray-900' }
             ].map((item, idx) => (
               <div key={idx} className="flex items-center space-x-4 p-5 bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl hover:shadow-lg transition-shadow border border-gray-200">
                 <div className={`bg-gradient-to-br ${item.color} p-3 rounded-xl`}>
@@ -36,7 +36,7 @@ const ContactSection = ({ t, lang }) => {
             {lang === 'ru' && 'Приходите и познакомьтесь с нашей школой!'}
           </p>
           <a
-  href="https://go.2gis.com/sYTTW"
+  href="https://2gis.kg/bishkek/geo/70000001020468752/74.488777,42.875952"
   target="_blank"
   rel="noopener noreferrer"
   className="block"

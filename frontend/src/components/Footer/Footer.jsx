@@ -13,66 +13,49 @@ const Footer = ({ t }) => {
             <p className="opacity-90 text-lg">{t.subtitle}</p>
           </div>
 
-          {/* Соцсети */}
+          {/* Соцсети - можно добавить при наличии */}
           <div>
             <h3 className="text-2xl font-black mb-4">{t.footer.follow}</h3>
             <div className="space-y-3">
-              <a
-                href="https://www.instagram.com/82_school_official/"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center space-x-2 hover:opacity-80 transition-opacity font-semibold"
-              >
-                <FaInstagram className="w-5 h-5" />
-                <span>82_school_official</span>
-              </a>
-              <a
-                href="https://www.tiktok.com/@82schoolbish"
+                <a
+                href="https://www.tiktok.com/@jaryk_koom?_r=1"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center space-x-2 hover:opacity-80 transition-opacity font-semibold"
               >
                 <FaTiktok className="w-5 h-5" />
-                <span>82schoolbish</span>
+                <span>@jaryk_koom</span>
               </a>
+
             </div>
           </div>
 
           {/* Разработчик */}
           <div>
             <h3 className="text-2xl font-black mb-4">{t.footer.developer}</h3>
-            <p className="opacity-90 text-lg">
-              Өмүрбеков Нурел<br />
-              9-з класс<br />
-              2025-2026
+            <p className="opacity-90 text-lg mb-3">
+              Шаршенбеков Омурбек<br />
+              9-г класс<br />
+              2024-2025
             </p>
-            <div className="flex flex-col space-y-2 mt-2">
+            <div className="flex flex-col space-y-2">
               <a
-                href="https://www.instagram.com/209_nurel/"
+                href="https://www.instagram.com/omkabekov/"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center space-x-2 hover:opacity-80 transition-opacity font-semibold"
               >
                 <FaInstagram className="w-5 h-5" />
-                <span>@209_nurel</span>
+                <span>@omkabekov</span>
               </a>
               <a
-                href="https://www.instagram.com/nurel.omurbekov.dev/"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center space-x-2 hover:opacity-80 transition-opacity font-semibold"
-              >
-                <FaInstagram className="w-5 h-5" />
-                <span>@nurel.omurbekov.dev</span>
-              </a>
-              <a
-                href="https://www.tiktok.com/@_omurbek0v_0"
+                href="https://www.tiktok.com/@O4.05.10"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center space-x-2 hover:opacity-80 transition-opacity font-semibold"
               >
                 <FaTiktok className="w-5 h-5" />
-                <span>@_omurbek0v_0</span>
+                <span>@O4.05.10</span>
               </a>
             </div>
           </div>
@@ -81,7 +64,7 @@ const Footer = ({ t }) => {
 
         <div className="border-t border-white/30 pt-8 text-center">
           <p className="opacity-90 text-lg font-semibold">
-            © 2025 {t.title}. {t.footer.rights}
+            © 2026 {t.title}. {t.footer.rights}
           </p>
         </div>
       </div>
